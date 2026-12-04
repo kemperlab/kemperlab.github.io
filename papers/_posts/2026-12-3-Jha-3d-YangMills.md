@@ -1,7 +1,7 @@
 ---
 layout  : paper
 title   : (3+1)D SU(2) Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic
-authors : Jha RG, Luo D, Kemper AF, Bakalov BN
+authors : Jha RG, Taher JI, Bakalov BN, Kemper AF
 year    : 2026
 ref     : "Jha et al., arXiv:2612.04479"
 journal : "arXiv:2612.04479"
