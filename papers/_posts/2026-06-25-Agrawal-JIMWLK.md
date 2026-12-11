@@ -9,7 +9,7 @@ arxiv   : 2603.02516
 doi     : 10.1103/d8tc-jkmk
 image   : /images/papers/agrawal-jimwlk.png
 ncsu    : True
-funding : DE-SC0025430, DARPA
+funding : DE-SC0025430, QSANDRA
 ---
 
 # Abstract
